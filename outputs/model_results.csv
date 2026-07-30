@@ -1,0 +1,4 @@
+model,accuracy,weighted_f1,model_file
+logistic_regression,0.8929,0.8933,models/logistic_regression.pkl
+random_forest,0.8929,0.8933,models/random_forest.pkl
+decision_tree,0.8571,0.8579,models/decision_tree.pkl
